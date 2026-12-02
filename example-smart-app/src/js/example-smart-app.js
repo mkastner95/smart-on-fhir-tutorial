@@ -15,7 +15,7 @@
                     type: 'Observation',
                     query: {
                       date: "gt2020-01-01",
-                      "_count":1000
+                      "_count":1000,
                       code: {
                         $or: ['http://loinc.org|8302-2', 'http://loinc.org|8462-4',
                               'http://loinc.org|8480-6', 'http://loinc.org|2085-9',
@@ -65,7 +65,7 @@
           p.hdl = getQuantityValueAndUnit(hdl[0]);
           p.ldl = getQuantityValueAndUnit(ldl[0]);
           p.temp = getQuantityValueAndUnit(temp[0]);
-
+          console.log (p)
           ret.resolve(p);
         });
       } else {
