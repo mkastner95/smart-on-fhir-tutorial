@@ -14,6 +14,8 @@
         var obv = smart.patient.api.fetchAll({
                     type: 'Observation',
                     query: {
+                      date: "gt2020-01-01",
+                      "_count":1000
                       code: {
                         $or: ['http://loinc.org|8302-2', 'http://loinc.org|8462-4',
                               'http://loinc.org|8480-6', 'http://loinc.org|2085-9',
